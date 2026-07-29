@@ -1,5 +1,8 @@
 # Creation Suite
 
+<img width="1024" height="559" alt="image" src="https://github.com/user-attachments/assets/9fd04cb6-0bfa-401b-9c63-59f435510936" />
+
+
 Creation Suite is a connected creative platform made up of four major applications that are designed to work as one system rather than as isolated tools.
 
 The suite vision is:
