@@ -64,6 +64,7 @@ This wiki is here to explain:
 ## Architecture Notes
 
 - [[Shared-First-Feature-Design]]
+- [[Suite-Asset-Manager]]
 
 ## Working Principle
 
