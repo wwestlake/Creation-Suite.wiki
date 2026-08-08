@@ -65,6 +65,7 @@ This wiki is here to explain:
 
 - [[Shared-First-Feature-Design]]
 - [[Suite-Asset-Manager]]
+- [[Piper-Sherpa-Onnx-TTS]]
 
 ## Working Principle
 
