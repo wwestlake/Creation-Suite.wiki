@@ -66,6 +66,7 @@ This wiki is here to explain:
 - [[Shared-First-Feature-Design]]
 - [[Suite-Asset-Manager]]
 - [[Piper-Sherpa-Onnx-TTS]]
+- [[Sampler-Resampling-Workbench-Spec]]
 
 ## Working Principle
 
