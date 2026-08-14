@@ -67,6 +67,7 @@ This wiki is here to explain:
 - [[Suite-Asset-Manager]]
 - [[Piper-Sherpa-Onnx-TTS]]
 - [[Sampler-Resampling-Workbench-Spec]]
+- [[Suite-Hotkey-Registry]]
 
 ## Working Principle
 
