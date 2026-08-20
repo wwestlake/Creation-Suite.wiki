@@ -74,6 +74,12 @@ Creation Station is now leaning harder into creative sound design:
 - exportable patch logic
 - runtime plugin integration for DAWs like Reaper
 
+## Current UI Follow-Ups
+
+- finish the executable icon pass so every suite app ships with its own embedded app icon in the shared debug/release bins
+- create missing branded icons for the remaining suite apps and replace generic Windows executable placeholders
+- keep shared-bin support files visually separated from app executables where practical so runtime DLLs do not read like first-class apps
+
 ## Runtime Plugin Direction
 
 The long-term ecosystem is bigger than the standalone app.
