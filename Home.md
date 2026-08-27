@@ -3,7 +3,9 @@
 <img width="1024" height="559" alt="image" src="https://github.com/user-attachments/assets/9fd04cb6-0bfa-401b-9c63-59f435510936" />
 
 
-Creation Suite is a connected creative platform made up of four major applications that are designed to work as one system rather than as isolated tools.
+Creation Suite is a connected creative platform made up of creative
+applications, development tools, and companion clients designed to work as one
+system rather than as isolated tools.
 
 The suite vision is:
 
@@ -39,6 +41,14 @@ Creation Live is the live production and streaming environment.
 
 It is planned as the suite's performance, broadcasting, and live-control surface with shared assets, shared automation concepts, and suite-level helper access.
 
+### Creation Developer
+
+Creation Developer is the Suite environment for creating FRust-based plugins.
+It works in the current shared project and stores plugin pods in that project's
+VFS workspace. Its PowerShell terminal, FRust REPL, and Frate VFS terminal are
+separate on purpose: host-machine commands, language evaluation, and Suite
+plugin work do not get mixed together.
+
 ## Core Suite Ideas
 
 The suite is being built around several central ideas:
@@ -68,6 +78,7 @@ This wiki is here to explain:
 - [[Piper-Sherpa-Onnx-TTS]]
 - [[Sampler-Resampling-Workbench-Spec]]
 - [[Suite-Hotkey-Registry]]
+- [[Creation-Developer]]
 
 ## Working Principle
 
