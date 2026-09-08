@@ -79,6 +79,7 @@ This wiki is here to explain:
 - [[Sampler-Resampling-Workbench-Spec]]
 - [[Suite-Hotkey-Registry]]
 - [[Creation-Developer]]
+- [[Djehuti-Spatial-Directory-Spec]]
 
 ## Working Principle
 
