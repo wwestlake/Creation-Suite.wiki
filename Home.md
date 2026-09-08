@@ -80,6 +80,7 @@ This wiki is here to explain:
 - [[Suite-Hotkey-Registry]]
 - [[Creation-Developer]]
 - [[Djehuti-Spatial-Directory-Spec]]
+- [[Character-Manufacturing-System]]
 
 ## Working Principle
 
