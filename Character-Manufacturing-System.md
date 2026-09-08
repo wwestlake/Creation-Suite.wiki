@@ -13,6 +13,14 @@ The system separates four things that should not be fused together:
 
 The recipe is editable. The generated definition is a reproducible build product. A scene never depends on an artist's machine path or an open Blender file.
 
+## Primary Use Case
+
+A game designer creates reusable base character types -- human or non-human -- with body, rig, textures, animations, clothing catalog, and approved appearance controls. The designer can publish named NPC or starter-character variations by changing age appearance, height, weight, muscularity, hair, materials, garments, and equipment without copying the original art source.
+
+The designer also configures the game's character-selection experience: allowed base types, exposed appearance controls and ranges, permitted clothing/hair/material choices, and the number of characters a player profile may create.
+
+A player selects an allowed base type, makes only the permitted appearance and clothing changes, and begins play with a saved character instance. Games that allow multiple characters keep each instance's appearance, equipment, progression, and world state distinct while retaining the same base-type compatibility contract.
+
 ## Shared Math Foundation
 
 The first implementation lives in the shared suite layer, not inside Djehuti Engine:
