@@ -80,6 +80,18 @@ Blender validates scale, ground placement, canonical rig and anchor contract, we
 6. Switch first-person, follow, top-down, and detachable fly camera modes without changing the character asset.
 7. Save, reopen, and rebuild entirely from VFS references.
 
+## Delivery Order
+
+1. Define and test VFS-backed base type, recipe, definition, policy, instance, and roster schemas.
+2. Validate Dave's Blender export at canonical scale and publish him as the first base type.
+3. Build a small morph library and deterministic recipe preview/publish path.
+4. Add shirt, trousers, boots, and a rigid prop as modular garments.
+5. Build the Engine designer panel and publish named variants plus a player customization policy.
+6. Build player selection and multiple-character roster support.
+7. Connect published characters to possession, Camera Director modes, and reusable FRust locomotion.
+
+The detailed implementation plan lives at `apps/CreationEngine/docs/CHARACTER_CREATOR_IMPLEMENTATION_PLAN.md`.
+
 ## Related Documents
 
 - `apps/CreationEngine/docs/CHARACTER_MANUFACTURING_SYSTEM_SPEC.md`
