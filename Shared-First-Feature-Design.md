@@ -8,7 +8,7 @@ Before adding a new feature, ask:
 2. If it would be useful elsewhere, what part is truly shared and what part is domain-specific?
 3. What flexibility is required so the shared version is actually reusable?
 4. Where should it live: app code, shared library, suite service, or suite-level contract?
-5. Does it touch shared concerns such as VFS, assets, CEL, AI/BYOK, transport, control surfaces, interop, or licensing?
+5. Does it touch shared concerns such as VFS, assets, FRust, AI/BYOK, transport, control surfaces, interop, or licensing?
 
 ## Design Rule
 
@@ -41,7 +41,7 @@ Features are strong shared candidates when they involve:
 - shell UI used across apps
 - suite settings and account management
 - AI provider and BYOK management
-- CEL language/runtime behavior
+- FRust language/runtime behavior
 - node graph infrastructure
 - shared asset identity, versioning, and storage
 - transport/control-surface behavior patterns

@@ -1,8 +1,10 @@
 # Cross-App Asset Interop Contract
 
-This document defines the shared asset and CEL interop contract the
+This document defines the shared asset and FRust interop contract the
 Creation suite should follow, with Creation Engine and Creation Station
 as the first two implementation targets.
+
+_Edit 2026-09-13: CEL was removed suite-wide and replaced with FRust everywhere; this document has been updated accordingly._
 
 Creation Movie and Creation Live should adopt the same contract after
 the Station/Engine integration path is stable.
@@ -14,8 +16,8 @@ This contract covers:
 - shared asset identity
 - immutable asset versioning
 - project VFS versus suite asset store responsibilities
-- CEL portability rules
-- graph-to-CEL relationship
+- FRust portability rules
+- graph-to-FRust relationship
 
 It does not define final network transport or a final shared service
 implementation.
@@ -70,27 +72,27 @@ Each asset version should record at minimum:
 - `domain_tags`
 - `metadata`
 
-## CEL Portability
+## FRust Portability
 
-CEL is the shared executable language across the suite.
+FRust is the shared executable language across the suite.
 
 Two categories matter:
 
-- core CEL with no host-specific calls
-- host CEL with explicit domain-specific intrinsic usage
+- core FRust with no host-specific calls
+- host FRust with explicit domain-specific intrinsic usage
 
-Core CEL must compile everywhere.
+Core FRust must compile everywhere.
 
-Host CEL must compile only where the app host policy allows its
+Host FRust must compile only where the app host policy allows its
 required domains.
 
 See also:
 
 - [CROSS_APP_LANGUAGE_DOMAINS.md](./CROSS_APP_LANGUAGE_DOMAINS.md)
 
-## CEL Asset Manifests
+## FRust Asset Manifests
 
-Every shared CEL asset should declare:
+Every shared FRust asset should declare:
 
 - required domains
 - entry points
@@ -109,9 +111,9 @@ language.
 
 The suite rule is:
 
-- graphs generate CEL
-- CEL is what the compiler and runtime execute
-- graph diagnostics should map back from generated CEL where practical
+- graphs generate FRust
+- FRust is what the compiler and runtime execute
+- graph diagnostics should map back from generated FRust where practical
 
 That keeps one executable language family instead of one per app.
 
@@ -119,27 +121,27 @@ That keeps one executable language family instead of one per app.
 
 Creation Engine already provides:
 
-- the reference CEL compiler/JIT stack
-- the reference domain-gating mechanism for CEL
+- the reference FRust compiler/JIT stack
+- the reference domain-gating mechanism for FRust
 - the initial zip-backed VFS direction
 
-Creation Engine should remain the reference implementation for the CEL
+Creation Engine should remain the reference implementation for the FRust
 core while Station converges on the same language system.
 
 ## Station Responsibilities
 
 Creation Station should:
 
-- replace its private language stack with the shared CEL path
+- replace its private language stack with the shared FRust path
 - move project asset references away from loose filesystem paths
 - adopt shared asset identity and immutable version semantics
-- add Station-specific audio domains and intrinsics on top of CEL
+- add Station-specific audio domains and intrinsics on top of FRust
 
 ## First Implementation Order
 
 1. shared asset reference structure
 2. Station project migration toward exact asset/version references
-3. Station adoption of CEL core and node system
+3. Station adoption of FRust core and node system
 4. Station audio-domain intrinsic layer
 5. broader suite asset catalog/index
 

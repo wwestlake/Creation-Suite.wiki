@@ -1,5 +1,14 @@
 # GS — Game Scripting: CEL (Creation Engine Language)
 
+> **ARCHIVED (2026-09-13):** CEL has been removed suite-wide and replaced
+> by FRust everywhere. GS1-GS11 below were genuinely completed in CEL as
+> described, but CEL itself is gone from this codebase now -- this plan
+> stays exactly as originally written (see its own "kept as-written for
+> historical accuracy" note just below) as a historical record of that
+> milestone work, not as documentation of current architecture. Anything
+> equivalent going forward is FRust-based; do not use this doc as a guide
+> to the current node/scripting system.
+
 > **Status** (tracked live in the [Creation Engine Build Plan](https://github.com/users/wwestlake/projects/18) GitHub Project):
 > **GS1–GS11 complete** (plus GS-Interop, a cross-app scripting milestone inserted after GS8 — see
 > `docs/CROSS_APP_LANGUAGE_DOMAINS.md`). Every milestone in this plan's original scope is done; see this doc's own

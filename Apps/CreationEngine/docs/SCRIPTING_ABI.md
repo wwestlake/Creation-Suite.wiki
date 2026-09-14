@@ -1,5 +1,16 @@
 # CEL Host ABI (GS5)
 
+> **ARCHIVED (2026-09-13):** CEL has been removed suite-wide and replaced
+> by FRust everywhere. This document describes the ABI of a language that
+> no longer exists in this codebase — kept as a historical technical
+> reference for the design pattern (host-boundary ABI rules for JIT'd
+> code), not as documentation of current architecture. FRust's own
+> host-extern convention (`extern fn` declarations,
+> `creation::frust::PluginRuntime::registerHostFunction`) is the current
+> equivalent; see `shared/FrustPluginRuntime` and
+> `apps/CreationEngine/Source/Frust/EngineFrustHost.h` for how it actually
+> works today.
+
 This document describes the boundary between JIT-compiled CEL code and
 the host engine (`EngineCore`) — the rules every intrinsic, and every
 CEL function, must follow so that generated LLVM IR, extern "C" host

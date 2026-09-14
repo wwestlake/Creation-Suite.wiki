@@ -21,13 +21,13 @@ The suite vision is:
 
 Creation Station is the audio and music production environment.
 
-It covers composition, recording, editing, sound design, plugin hosting, asset creation, and audio-focused CEL workflows.
+It covers composition, recording, editing, sound design, plugin hosting, asset creation, and audio-focused FRust workflows.
 
 ### Creation Engine
 
 Creation Engine is the interactive world and runtime authoring environment.
 
-It is currently the reference implementation for CEL, LLVM-backed runtime work, and node-to-code generation.
+It is currently the reference implementation for FRust, LLVM-backed runtime work, and node-to-code generation.
 
 ### Creation Movie
 
@@ -55,7 +55,7 @@ The suite is being built around several central ideas:
 
 - shared VFS-backed storage and asset identity
 - non-destructive handling of original artist source material
-- CEL as the shared procedural language across apps
+- FRust as the shared procedural language across apps
 - domain-specific capabilities layered on top of shared foundations
 - shared transport and shell UI patterns where appropriate
 - shared AI/BYOK provider management at the suite level

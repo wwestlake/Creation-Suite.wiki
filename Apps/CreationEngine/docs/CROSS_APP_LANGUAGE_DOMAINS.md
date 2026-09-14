@@ -1,5 +1,17 @@
 # Cross-App Language Domain Registry (GS-Interop)
 
+> **Update (2026-09-13):** CEL has been removed suite-wide and replaced
+> by FRust everywhere. Everything below describing CEL-specific
+> internals -- `Language/include/lang/intrinsics.def`, `IntrinsicDomain`/
+> `IntrinsicDomainSet`, `RegisterAbiTrampolines`, `celc`, the `Language/`
+> tree itself -- is historical: none of it exists in this codebase
+> anymore, and FRust does not (yet) have an equivalent enforced
+> domain-gating mechanism. The **domain string vocabulary table** below
+> is still real design intent, independent of CEL -- it's the naming
+> each app already committed to for its own allow/reject list -- and
+> should carry forward as the target vocabulary for whatever FRust's own
+> domain-gating mechanism ends up being, once one exists.
+
 This document is the cross-app "domain registry and intrinsic ownership
 map" called for by step 4 of Creation Station's coordination doc
 (`docs/Creation-Shared-Language-Rollout.md` in that repo). It exists
@@ -122,8 +134,9 @@ This registry does not, by itself:
   rollout doc: "Do not try to force all four apps onto one giant repo
   or one giant runtime immediately."
 - Touch Creation Station's language integration. Station's own bespoke
-  Patina compiler stack has already been removed (Station now consumes
-  the shared CEL frontend directly) — no host-dialect decision remains.
+  Patina compiler stack, and the CEL frontend that later replaced it,
+  have both been removed — Station now consumes FRust directly — no
+  host-dialect decision remains.
 - Build a "CoreLib" (shared math/allocators/threading/serialization/
   logging) — a distinct, later concern.
 - Add a string↔`IntrinsicDomain` conversion function inside CEL. No
