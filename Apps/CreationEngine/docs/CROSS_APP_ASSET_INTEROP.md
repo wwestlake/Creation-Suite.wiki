@@ -4,8 +4,6 @@ This document defines the shared asset and FRust interop contract the
 Creation suite should follow, with Creation Engine and Creation Station
 as the first two implementation targets.
 
-_Edit 2026-09-13: CEL was removed suite-wide and replaced with FRust everywhere; this document has been updated accordingly._
-
 Creation Movie and Creation Live should adopt the same contract after
 the Station/Engine integration path is stable.
 
@@ -85,10 +83,6 @@ Core FRust must compile everywhere.
 
 Host FRust must compile only where the app host policy allows its
 required domains.
-
-See also:
-
-- [CROSS_APP_LANGUAGE_DOMAINS.md](./CROSS_APP_LANGUAGE_DOMAINS.md)
 
 ## FRust Asset Manifests
 
